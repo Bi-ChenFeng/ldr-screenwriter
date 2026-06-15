@@ -1,0 +1,16 @@
+# Secrets — NEVER commit real API keys
+.env
+*.env
+!.env.example
+
+# Generated audio / outputs
+outputs/
+*.mp3
+*.wav
+*.flac
+*.opus
+
+# OS / Python cruft
+.DS_Store
+__pycache__/
+*.pyc
